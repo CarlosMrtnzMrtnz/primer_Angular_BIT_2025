@@ -1,0 +1,20 @@
+
+<div class="d-flex justify-content-center my-2">
+    <h2 >Dasboard</h2>
+</div>
+<!-- <h1>{{contador}}</h1> -->
+
+<div class="d-flex gap-3 flex-wrap">
+
+    @for (item of arrayNotas; track $index) {
+
+        <app-card-notas
+        [titulo]="item.titulo"
+        [descripcion]="item.descripcion"
+        (edit)="eventoEscuchado()"
+        ></app-card-notas>
+    }
+</div>
+
+
+
